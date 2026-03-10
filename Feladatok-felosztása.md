@@ -1,4 +1,6 @@
-[Tasks.txt](https://github.com/user-attachments/files/25792891/Tasks.txt)
+[Tasks.txt](https://github.com/user-attachments/files/25867097/Tasks.txt)
+
+Akit zárójelbe raktam az ideiglenesen mentesítve van!
 
 1. Skeleton (input, output)
 2. Ütközési esemény érzékelése
