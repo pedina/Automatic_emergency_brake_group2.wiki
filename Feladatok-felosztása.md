@@ -13,11 +13,11 @@ Akit zárójelbe raktam az ideiglenesen mentesítve van!
 - konfigurálhatóság
 - komfort
 
-1. hét - Skeleton (i/o): - ros node: (kb. 3 óra/node), interface-el együtt
-		- behavior planner - (Edina) - András
-		- plan long emergency - Anna
-		- control long emergency - Zoli
-	- node feladata
+1. hét - Skeleton (i/o): 1. - ros node: (kb. 3 óra/node), interface-el együtt
+1. 		- behavior planner - (Edina) - András
+1. 		- plan long emergency - Anna
+1. 		- control long emergency - Zoli
+1. 	- node feladata
 
 - Ütközési esemény érzékelése (mennyi idő múlva következik be?): kb. 4 óra - (Timót) - Szabolcs
 - Döntéshozatal (lassulás, fékezés): kb. 3 óra - Dani
