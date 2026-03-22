@@ -1,0 +1,1 @@
+![folyamatábra](https://raw.githubusercontent.com/CooperativeResearchPlatform/Automatic_emergency_brake/main/doc/images/architecture.png)
